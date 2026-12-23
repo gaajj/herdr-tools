@@ -1,0 +1,13 @@
+{
+  "place": "none",
+  "title": "Gruvbox",
+  "overlay": { "kind": "popup", "at": "top", "offset": 60, "width": 520 },
+  "palette": [
+    {
+      "title": "Gruvbox: choose a theme",
+      "command": "mod.open",
+      "args": { "name": "gruvbox" },
+      "words": "theme colors look dark light contrast hard medium soft"
+    }
+  ]
+}
